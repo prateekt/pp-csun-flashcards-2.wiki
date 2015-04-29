@@ -1,4 +1,4 @@
-#The documentation of A Multi-platform flashcard solution for persons with cognitive/learning disabilities
+#Project Overview
 
 Introduction
 
